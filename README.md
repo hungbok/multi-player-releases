@@ -11,12 +11,12 @@ Shows two to eight videos at once, all of them on **exactly the same frame**. Fo
 ## What it does
 
 - **Never apart**: all videos are drawn in one go. When one of them is not ready, all of them wait: playing may get slower, but the videos do not drift. They are matched by **time** or by **frame number**, also with different or variable frame rates.
-- **Drag and drop**: drop a video on the place where it should go. Several files, or a folder, fill the empty places and add new ones. Drag a name to change places, drag the lines between the videos to change their sizes.
+- **Drag and drop**: dropped on a video, a file replaces it; dropped at an edge of the window or between two videos, it gets a new place there (up to eight). Left, right, above or below: that is how you arrange them, and the place is shown before you let go. Drag a name to move a video, drag the lines between them to change their sizes.
 - **Three views**: side by side; two videos in one picture, divided by a line; or one at full size, switched with the number keys. Zooming and moving apply to all videos alike.
 - **Difference**: only what differs from the reference lights up, amplified 1 to 32 times, in its colours or as a heat map.
 - **Analysis**: goes through the whole video, marks on the timeline where something changed, and takes you there with `N`. Small changes, such as one word of a subtitle, are told apart from mere loss of quality.
 - **In numbers**: PSNR and SSIM of every frame (brightness, measured the way FFmpeg does), frame type (I/P/B) and size, bit rate.
-- **Offset**: when one version starts later, move that video alone by single frames.
+- **Alone and together**: every video has a bar of its own that takes it alone to another scene. The distance that comes about is kept when the bar for **all** moves everything. Hold `Shift` while dragging, or use the wheel, to go by single frames; **Line up all** takes it back.
 - Repeat a part, 0.1× to 4× speed, choose which video and audio track to hear, save the view or a frame as PNG, full screen.
 - MP4, MKV, MOV, AVI, WebM, TS and whatever else FFmpeg reads; H.264, HEVC, AV1, VP9, ProRes and more. Decoded by the graphics card, or by the processor where the card cannot. HDR is adapted to normal screens.
 - **Goes on where you left**: the videos and their position, size and place of the window, sizes of the videos and every setting are the same the next time.
@@ -47,6 +47,7 @@ At the start and every four hours the program looks for a new version and fetche
 | `R` | Chosen video becomes the reference |
 | `, .` | Move only the chosen video by a frame |
 | `T` | Match by time / by frame |
+| `B` | A bar for every video, on / off |
 | `Wheel, Z, 0` | Zoom, actual size, fit |
 | `[ ] \` | Start and end of a part, none |
 | `I` | Video information |
